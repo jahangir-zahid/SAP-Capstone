@@ -1,55 +1,54 @@
 # 📊 Student Performance Dashboard
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=25&duration=2800&pause=900&color=38D9C8&center=true&vCenter=true&width=650&lines=STUDENT+PERFORMANCE+ANALYTICS;Turning+Marks+Into+Meaningful+Insights;Analyze.+Visualize.+Improve](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=700\&size=25\&duration=2800\&pause=900\&color=38D9C8\&center=true\&vCenter=true\&width=650\&lines=STUDENT+PERFORMANCE+ANALYTICS;Turning+Marks+Into+Meaningful+Insights;Analyze.+Visualize.+Improve)." alt="Animated project title" /> \</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=25&duration=2800&pause=900&color=38D9C8&center=true&vCenter=true&width=650&lines=STUDENT+PERFORMANCE+ANALYTICS;Turning+Marks+Into+Insights;Analyze.+Visualize.+Improve](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=700\&size=25\&duration=2800\&pause=900\&color=38D9C8\&center=true\&vCenter=true\&width=650\&lines=STUDENT+PERFORMANCE+ANALYTICS;Turning+Marks+Into+Insights;Analyze.+Visualize.+Improve)." alt="Student Performance Analytics" /> \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-Data%20Analysis-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-Data%20Analysis-3776AB?style=flat-square\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-Data%20Processing-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-Data%20Processing-150458?style=flat-square\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=flat-square](https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Project-Student%20Analytics-38D9C8?style=flat-square](https://img.shields.io/badge/Project-Student%20Analytics-38D9C8?style=flat-square)" /> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Python-Data_Analysis-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-Data_Analysis-3776AB?style=flat-square\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-Data_Processing-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-Data_Processing-150458?style=flat-square\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NumPy-Numerical_Computing-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-Numerical_Computing-013243?style=flat-square\&logo=numpy\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=flat-square](https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=flat-square)" /> \</p>
 
 ---
 
 ## ◈ Project Overview
 
-The **Student Performance Dashboard** is a Python-based data analysis and visualization project that transforms student marks into meaningful academic insights.
+The **Student Performance Dashboard** is a Python-based data analysis project designed to analyze and visualize students' academic performance.
 
-Using a CSV dataset, the system processes student records, calculates academic performance, generates graphical representations, and identifies students and subjects that may need additional attention.
+It reads student records from a CSV file, processes subject-wise marks, calculates total and average scores, and generates visual insights to help identify weak subjects and students who may need academic improvement.
 
-The goal is simple: make academic performance analysis faster, clearer, and more informative.
+The project aims to make academic result analysis faster, easier, and more informative.
 
-## ◈ Key Capabilities
+## ◈ Key Features
 
-| Feature                    | Description                                   |
-| :------------------------- | :-------------------------------------------- |
-| 📋 Student Records         | View all available student records            |
-| 🔍 Student Search          | Search and analyze individual student results |
-| 📈 Class Average           | Calculate overall class performance           |
-| 📊 Bar Charts              | Compare marks and academic performance        |
-| 🥧 Pie Charts              | Visualize performance distribution            |
-| ⚠️ Weak Area Detection     | Identify weak subjects and students           |
-| 💡 Improvement Suggestions | Provide suggestions based on performance      |
+| Feature                    | Description                               |
+| :------------------------- | :---------------------------------------- |
+| 📋 Student Records         | View all student records                  |
+| 🔍 Student Search          | Search individual student results         |
+| 📈 Class Average           | Calculate the overall class average       |
+| 📊 Bar Charts              | Compare subject-wise performance          |
+| 🥧 Pie Charts              | Visualize performance distribution        |
+| ⚠️ Weak Area Detection     | Identify weak subjects and students       |
+| 💡 Improvement Suggestions | Generate suggestions based on performance |
 
-## ◈ How It Works
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/01-CSV%20DATA-38D9C8?style=for-the-badge](https://img.shields.io/badge/01-CSV%20DATA-38D9C8?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/02-PROCESSING-4D9DE0?style=for-the-badge](https://img.shields.io/badge/02-PROCESSING-4D9DE0?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/03-ANALYSIS-F4B942?style=for-the-badge](https://img.shields.io/badge/03-ANALYSIS-F4B942?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/04-VISUALIZATION-E879A5?style=for-the-badge](https://img.shields.io/badge/04-VISUALIZATION-E879A5?style=for-the-badge)" /> \</p>
+## ◈ System Workflow
 
 ```mermaid
 flowchart TD
-    A["📁 Student CSV Dataset"] --> B["🐍 Load Data Using Pandas"]
-    B --> C["🧹 Process Student Records"]
-    C --> D["🧮 Calculate Total & Average Marks"]
-    D --> E["📊 Analyze Academic Performance"]
-    E --> F["📈 Generate Bar Charts"]
-    E --> G["🥧 Generate Pie Charts"]
-    E --> H["⚠️ Identify Weak Subjects & Students"]
-    F --> I["💡 Performance Insights"]
+    A["Student CSV Dataset"] --> B["Load Data with Pandas"]
+    B --> C["Process Student Records"]
+    C --> D["Calculate Total and Average Marks"]
+    D --> E["Analyze Academic Performance"]
+    E --> F["Generate Bar Charts"]
+    E --> G["Generate Pie Charts"]
+    E --> H["Identify Weak Subjects and Students"]
+    F --> I["Performance Insights"]
     G --> I
     H --> I
+    I --> J["Improvement Suggestions"]
 
     style A fill:#163B4A,color:#fff,stroke:#38D9C8
-    style I fill:#164E46,color:#fff,stroke:#38D9C8
+    style J fill:#164E46,color:#fff,stroke:#38D9C8
 ```
 
 ## ◈ Dataset Information
 
-The project uses a CSV file containing student academic records.
+The project uses a CSV dataset containing student academic records.
 
 **Subjects included:**
 
@@ -72,15 +71,13 @@ The project uses a CSV file containing student academic records.
 
 ## ◈ Technology Stack
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,vscode](https://skillicons.dev/icons?i=python,vscode)" />
-\</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,vscode](https://skillicons.dev/icons?i=python,vscode)" alt="Python and VS Code" /> \</p>
 
 | Technology         | Purpose                        |
 | :----------------- | :----------------------------- |
 | Python             | Core programming language      |
 | Pandas             | CSV handling and data analysis |
-| NumPy              | Numerical operations           |
+| NumPy              | Numerical calculations         |
 | Matplotlib         | Data visualization             |
 | Jupyter Notebook   | Interactive development        |
 | Visual Studio Code | Code editing and development   |
@@ -88,18 +85,16 @@ The project uses a CSV file containing student academic records.
 ## ◈ Project Outcomes
 
 - Efficient processing of student academic records.
-- Accurate calculation of total and average marks.
-- Clear graphical representation of academic performance.
-- Easier identification of weak subjects and students.
-- Faster analysis compared with manual calculations.
-- Useful insights to support academic improvement.
+- Calculation of total and average marks.
+- Graphical representation of academic performance.
+- Identification of weak subjects and students.
+- Faster and easier academic result analysis.
+- Performance-based improvement suggestions.
 
 ## ◈ Future Enhancements
 
-The project can be expanded with the following features:
-
 - [ ] Develop a Graphical User Interface (GUI).
-- [ ] Convert the dashboard into a web application.
+- [ ] Convert the project into a web application.
 - [ ] Implement a student ranking system.
 - [ ] Add an automatic grading system.
 - [ ] Integrate a database for student records.
@@ -107,24 +102,14 @@ The project can be expanded with the following features:
 
 ## ◈ Skills Demonstrated
 
-`Python` · `Data Analysis` · `Pandas` · `NumPy` · `Matplotlib` · `CSV Processing` · `Data Visualization` · `Exploratory Data Analysis`
+`Python` · `Pandas` · `NumPy` · `Matplotlib` · `Data Analysis` · `CSV Processing` · `Data Visualization`
 
 ---
 
 ## ◈ Developer
 
-\<p align="center">
-&#x20; \<strong>JAHANGIR ALI\</strong>\<br/>
-&#x20; \<sub>Data Science Enthusiast | Aspiring Machine Learning Engineer\</sub>
-&#x20; \<br/>\<br/>
-&#x20; \<a href="[https://github.com/jahangir-zahid](https://github.com/jahangir-zahid)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/jahangir-ali-51b8a036b/](https://www.linkedin.com/in/jahangir-ali-51b8a036b/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<strong>JAHANGIR ALI\</strong>   \<br />   \<sub>Data Science Enthusiast | Aspiring Machine Learning Engineer\</sub>   \<br />\<br />   \<a href="[https://github.com/jahangir-zahid](https://github.com/jahangir-zahid)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<a href="[https://www.linkedin.com/in/jahangir-ali-51b8a036b/](https://www.linkedin.com/in/jahangir-ali-51b8a036b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a> \</p>
 
 \<p align="center">
-&#x20; \<sub>Turning academic data into actionable insights. 📊\</sub>
+&#x20; \<sub>Turning academic data into meaningful insights. 📊\</sub>
 \</p>

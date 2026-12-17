@@ -1,8 +1,11 @@
 # 📊 Student Performance Dashboard
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=25&duration=2800&pause=900&color=38D9C8&center=true&vCenter=true&width=650&lines=STUDENT+PERFORMANCE+ANALYTICS;Turning+Marks+Into+Insights;Analyze.+Visualize.+Improve](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=700\&size=25\&duration=2800\&pause=900\&color=38D9C8\&center=true\&vCenter=true\&width=650\&lines=STUDENT+PERFORMANCE+ANALYTICS;Turning+Marks+Into+Insights;Analyze.+Visualize.+Improve)." alt="Student Performance Analytics" /> \</p>
+<p align="center">   
+<img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=25&duration=2800&pause=900&color=38D9C8&center=true&vCenter=true&width=650&lines=STUDENT+PERFORMANCE+ANALYTICS;Turning+Marks+Into+Insights;Analyze.+Visualize.+Improve](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=700\&size=25\&duration=2800\&pause=900\&color=38D9C8\&center=true\&vCenter=true\&width=650\&lines=STUDENT+PERFORMANCE+ANALYTICS;Turning+Marks+Into+Insights;Analyze.+Visualize.+Improve)." alt="Student Performance Analytics" /> 
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-Data_Analysis-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-Data_Analysis-3776AB?style=flat-square\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-Data_Processing-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-Data_Processing-150458?style=flat-square\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NumPy-Numerical_Computing-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-Numerical_Computing-013243?style=flat-square\&logo=numpy\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=flat-square](https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=flat-square)" /> \</p>
+<p align="center">   \<img src="[https://img.shields.io/badge/Python-Data_Analysis-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-Data_Analysis-3776AB?style=flat-square\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Pandas-Data_Processing-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-Data_Processing-150458?style=flat-square\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NumPy-Numerical_Computing-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-Numerical_Computing-013243?style=flat-square\&logo=numpy\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=flat-square](https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=flat-square)" /> 
+</p>
 
 ---
 
@@ -108,8 +111,18 @@ The project uses a CSV dataset containing student academic records.
 
 ## ◈ Developer
 
-\<p align="center">   \<strong>JAHANGIR ALI\</strong>   \<br />   \<sub>Data Science Enthusiast | Aspiring Machine Learning Engineer\</sub>   \<br />\<br />   \<a href="[https://github.com/jahangir-zahid](https://github.com/jahangir-zahid)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<a href="[https://www.linkedin.com/in/jahangir-ali-51b8a036b/](https://www.linkedin.com/in/jahangir-ali-51b8a036b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a> \</p>
+<p align="center">   
+<strong>JAHANGIR ALI</strong>   
+<br />   
+<sub>Data Science Enthusiast | Aspiring Machine Learning Engineer</sub> 
+<br /><br />   
+<a href="[https://github.com/jahangir-zahid](https://github.com/jahangir-zahid)">
+<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   
+</a>  <a href="[https://www.linkedin.com/in/jahangir-ali-51b8a036b/](https://www.linkedin.com/in/jahangir-ali-51b8a036b/)">     
+<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>  </a> </p>
 
-\<p align="center">
-&#x20; \<sub>Turning academic data into meaningful insights. 📊\</sub>
-\</p>
+<p align="center">
+&#x20;
+    
+<sub> Turning academic data into meaningful insights. 📊</sub>
+</p>

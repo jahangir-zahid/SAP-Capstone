@@ -1,4 +1,3 @@
-# 📊 Student Performance Dashboard
 
 <p align="center">   
 <img src="[https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=25&duration=2800&pause=900&color=38D9C8&center=true&vCenter=true&width=650&lines=STUDENT+PERFORMANCE+ANALYTICS;Turning+Marks+Into+Insights;Analyze.+Visualize.+Improve](https://readme-typing-svg.demolab.com?font=Space+Mono\&weight=700\&size=25\&duration=2800\&pause=900\&color=38D9C8\&center=true\&vCenter=true\&width=650\&lines=STUDENT+PERFORMANCE+ANALYTICS;Turning+Marks+Into+Insights;Analyze.+Visualize.+Improve)." alt="Student Performance Analytics" /> 
